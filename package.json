@@ -6,7 +6,7 @@
     "http": "^0.0.1-security",
     "uuid": "^13.0.0"
   },
-  "type": "commonjs",
+  "type": "module",
   "name": "test-node",
   "version": "1.0.0",
   "description": "",
